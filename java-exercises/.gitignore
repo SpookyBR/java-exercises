@@ -1,0 +1,16 @@
+# Java compilado
+out/
+bin/
+*.class
+
+# IDEs
+.vscode/
+.idea/
+*.iml
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+
+# Arquivos compactados
+*.zip
